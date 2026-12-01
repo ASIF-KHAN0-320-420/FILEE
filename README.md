@@ -1,10 +1,16 @@
 ## First ye command lagana 👇👇
 ## Python 3.11 install karo
 
-```bash
-curl -fsSL [https://raw.githubusercontent.com/adybag14-cyber/termux-python/main/install.sh](https://raw.githubusercontent.com/adybag14-cyber/termux-python/main/install.sh) | bash -s -- 3.11
-```
-
+- `pkg update -y`
+- `pkg upgrade -y`
+- `pkg install tur-repo -y`
+- `pkg install python3.11 -y`
+- `pkg install python3.11-pip -y`
+- `python3.11 --version`
+- `python3.11 -m pip install --upgrade pip`
+- `python3.11 -m pip install requests`
+- `python3.11 -m pip install beautifulsoup4`
+- `python3.11 -m pip install bs4`
 ## ⚡ INSTALL TOOL ON TERMUX
 
 - `pkg update`
