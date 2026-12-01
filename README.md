@@ -37,4 +37,4 @@
 
 - `cd FILEE`
 
-- `python FILER.py`
+- `python3.11 FILER.py`
